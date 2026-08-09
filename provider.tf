@@ -7,7 +7,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "latest-84s-remote-state-dev"
+    bucket = "bnsaws-remote-state"
     key    = "roboshop-dev-runner"
     region = "us-east-1"
     encrypt        = true
